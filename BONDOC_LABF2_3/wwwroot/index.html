@@ -1,0 +1,37 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>JS Lab — Odd/Even Checker</title>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+    <main class="card">
+        <h1>Lab Activity: JOLLIBEE</h1>
+
+        <form id="numForm" novalidate>
+            <label>
+                Enter the number you want to check
+                <input id="numInput" type="text" placeholder="e.g., 5" autocomplete="off" />
+            </label>
+
+            <div class="actions">
+                <button type="submit">Check</button>
+                <button type="reset" class="ghost">Reset</button>
+            </div>
+        </form>
+
+        <!-- echo line -->
+        <pre id="echo" class="echo"></pre>
+
+        <!-- result -->
+        <p id="result" class="label"></p>
+
+        <!-- errors -->
+        <ul id="errors" class="errors" hidden></ul>
+    </main>
+
+    <script src="/numbercheck.js" defer></script>
+</body>
+</html>
